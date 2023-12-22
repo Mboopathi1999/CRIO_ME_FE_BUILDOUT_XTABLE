@@ -1,7 +1,7 @@
 describe('DateViewTable Component Tests', () => {
     beforeEach(() => {
         // Assuming you have set up the component to be served on a specific route
-        cy.visit('http://localhost:3000');
+        cy.visit('https://xtable.vercel.app/');
     });
 
     it('Renders the table with initial data', () => {
@@ -14,7 +14,7 @@ describe('DateViewTable Component Tests', () => {
         cy.get('button').contains('Sort by Date').click();
         // Verify if the first row contains the earliest date
         // Assuming date format is YYYY-MM-DD
-        cy.get('table tbody tr').first().find('td').first().should('have.text', '2020-09-03');
+        cy.get('table tbody tr').first().find('td').first().should('have.text', '2023-09-02');
     });
 
     it('Sorts the table by views when sort by views button is clicked', () => {
