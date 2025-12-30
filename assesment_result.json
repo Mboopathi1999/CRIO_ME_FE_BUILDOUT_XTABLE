@@ -1,0 +1,5 @@
+{
+    "Test Case 1: DateViewTable Component Tests - Renders the table with initial data": "TEST_STATUS_SUCCESS",
+    "Test Case 2: DateViewTable Component Tests - Sorts the table by date when sort by date button is clicked": "TEST_STATUS_SUCCESS",
+    "Test Case 3: DateViewTable Component Tests - Sorts the table by views when sort by views button is clicked": "TEST_STATUS_SUCCESS"
+}
